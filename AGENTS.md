@@ -31,6 +31,15 @@ and `package.json.homepage` is `https://jamesgibson.co`; they must agree or the 
 nothing is published. The old `jamesgibson.co` repository is not the Pages source; do not deploy
 from it or move the domain without asking.
 
+## Generated files
+
+- `public/status.json` is **machine-written**. `fire-marshall`'s daily publish job copies the lab's
+  observation status into it, runs the guard, and commits. Do not hand-edit it: a local edit is
+  overwritten on the next run, and a hand-committed one is a claim with no probe behind it. The page
+  that explains it is `src/content/work/lab-status.md`; the probe is
+  `fire-marshall/retrieve/observe.py`.
+- `dist/` is output. `src/content/**` and `src/pages/**` are the source.
+
 ## Content
 
 - One page = one file: `src/content/<section>/<slug>.md`, frontmatter `title` + `description`
