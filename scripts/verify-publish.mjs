@@ -173,6 +173,7 @@ const knownFiles = new Set([
   '/robots.txt',
   '/sitemap.xml',
   '/favicon.svg',
+  '/status.json',
   '/.well-known/ai-catalog.json',
 ])
 for (const file of contentFiles) {

@@ -1,0 +1,83 @@
+{
+  "schema": 1,
+  "generated_at": "2026-11-27T08:27:49+00:00",
+  "stale_after_seconds": 3600,
+  "state": "unreachable",
+  "lab": {
+    "instance": null,
+    "isotope": null,
+    "rung": null,
+    "role": null,
+    "ready": null
+  },
+  "tools": [
+    {
+      "name": "adhd",
+      "reachable": false,
+      "rung": null,
+      "ready": null,
+      "lights": null,
+      "red": []
+    },
+    {
+      "name": "ocd-smoke-alarm",
+      "reachable": false,
+      "rung": null,
+      "ready": null,
+      "lights": null,
+      "red": []
+    },
+    {
+      "name": "lezz.go",
+      "reachable": false,
+      "rung": null,
+      "ready": null,
+      "lights": null,
+      "red": []
+    },
+    {
+      "name": "tuner",
+      "reachable": false,
+      "rung": null,
+      "ready": null,
+      "lights": null,
+      "red": []
+    },
+    {
+      "name": "isotope",
+      "reachable": false,
+      "rung": null,
+      "ready": null,
+      "lights": null,
+      "red": []
+    },
+    {
+      "name": "fire-marshall",
+      "reachable": true,
+      "rung": null,
+      "ready": null,
+      "lights": null,
+      "red": []
+    }
+  ],
+  "protections": {
+    "observed": 11,
+    "match": 0,
+    "drift": 0,
+    "unverified": 1,
+    "unobserved": 10,
+    "drifting": []
+  },
+  "totals": {
+    "tools": 6,
+    "reachable": 1,
+    "lights": {
+      "total": 0,
+      "green": 0,
+      "yellow": 0,
+      "red": 0,
+      "dark": 0,
+      "unknown": 0
+    }
+  }
+}
