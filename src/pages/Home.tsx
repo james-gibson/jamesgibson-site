@@ -31,7 +31,7 @@ export function Home() {
             <MotionReveal preset="fade-up">
               <p className="inline-flex items-center gap-2 rounded-full border border-line bg-surface/80 px-3 py-1 text-xs tracking-wide text-muted">
                 <span className="h-1.5 w-1.5 rounded-full bg-pulse" />
-                Denver, CO · working remotely
+                Denver, CO 
               </p>
             </MotionReveal>
 

@@ -13,7 +13,7 @@ current statement of the same standards.
 
 ## Profile
 
-Systems and platform architect based in Denver, working remotely. The commercial record includes
+Systems and platform architect based in Denver. The commercial record includes
 Node.js and TypeScript, with earlier work in Flex/AS3, .NET and Oracle. The CV on file records 26
 years in programming, 12 years working with technical, operational and engineering leadership, and
 10 years in hands-on team and project leadership roles (as of 2026-11-19).
