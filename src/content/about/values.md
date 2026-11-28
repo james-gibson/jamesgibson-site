@@ -34,11 +34,17 @@ The features were not the difference; the handoff was.
 
 ## Environmental sustainability
 
-62,000 billing statements mapped to facility-level usage across every Navy installation, in
-multiple time zones, feeding a competition that reduced actual kilowatt-hours. The current record
-is 1,188 days of solar production against weather, with snow separated from soiling, published
-alongside what was excluded and what still narrows the population — see
-[le.gume-energy](/work/le-gume-energy).
+Two separate records, not one.
+
+**Contracting — NSGEM, U.S. Navy.** While at GISi (2012–2014), I worked on NSGEM for Commander,
+Navy Installations Command: 62,000 billing statements mapped to facility-level usage across Navy
+installations, in multiple time zones, feeding a competition that reduced actual kilowatt-hours.
+The system was the client's, and the energy outcome is the Navy's.
+
+**Research — le.gume-energy.** The solar record is mine: 1,188 days of production from my own house
+against weather, with snow separated from soiling, published alongside what was excluded and what
+still narrows the population. It is a personal data record, not client work, and it does not
+describe the Navy system. See [le.gume-energy](/work/le-gume-energy).
 
 ## Why these four together
 
