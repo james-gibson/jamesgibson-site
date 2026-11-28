@@ -1,6 +1,8 @@
 import { Link } from 'react-router-dom'
 import { PAGES, SECTIONS } from '../lib/content'
 
+const base = import.meta.env.BASE_URL
+
 export function SiteFooter() {
   return (
     <footer className="mt-20 border-t border-line/80 bg-surface/40">
@@ -10,11 +12,11 @@ export function SiteFooter() {
             james<span className="text-pulse">.</span>gibson
           </p>
           <p className="mt-2 max-w-xs text-sm leading-6 text-muted">
-            Node.js Platform Architect in Denver. Platform architecture, developer enablement and
+            Systems and platform architect in Denver. Verifiable systems, developer leverage and
             technical leadership.
           </p>
           <p className="mt-4 font-mono text-xs text-muted">
-            {PAGES.length} pages · {SECTIONS.length} sections · static site
+            {PAGES.length} pages · {SECTIONS.length} sections · static build · no trackers
           </p>
         </div>
 
@@ -43,7 +45,7 @@ export function SiteFooter() {
 
       <div className="mx-auto flex w-full max-w-6xl flex-col gap-2 border-t border-line-soft px-5 py-5 text-xs text-muted sm:flex-row sm:items-center sm:justify-between sm:px-8">
         <p>
-          Built with React, Vite and Tailwind. Motion by{' '}
+          AGPL-3.0 · static build · no trackers · motion by{' '}
           <a
             href="https://fancy-ui.rama.app"
             target="_blank"
@@ -61,9 +63,22 @@ export function SiteFooter() {
             rel="noreferrer noopener"
             className="hover:text-cream"
           >
-            james-gibson/jamesgibson-site
+            source
           </a>{' '}
-          · AGPL-3.0 ·{' '}
+          ·{' '}
+          <a
+            href="https://james-gibson.github.io/le.plot/"
+            target="_blank"
+            rel="noreferrer noopener"
+            className="hover:text-cream"
+          >
+            plot
+          </a>{' '}
+          ·{' '}
+          <a href={`${base}llms.txt`} className="hover:text-cream">
+            llms.txt
+          </a>{' '}
+          ·{' '}
           <Link to="/contact/details" className="hover:text-cream">
             contact
           </Link>

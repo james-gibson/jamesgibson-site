@@ -74,7 +74,8 @@ window, at a Fortune 500 company — approximately seven to eleven million.
 Six Go services sharing one trust protocol: advertise over mDNS, verify capability before granting
 a rung, refuse to display a peer you cannot attest. The composition is the point — protocol,
 monitor, dashboard, orchestrator and a docs corpus, with the argument published before the
-product. The projects are under [work](/work); the reasoning is under [ideas](/ideas).
+product. The public map of those systems is [le.plot](/work/le-plot); the projects are under
+[work](/work) and the reasoning under [ideas](/ideas).
 
 ## Naval Shore Geospatial Energy Module
 

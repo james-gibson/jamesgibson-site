@@ -50,7 +50,7 @@ from it or move the domain without asking.
 - Voice: plain, specific, first person for James's own story. No invented traction, no
   superlatives without a measurement, no numbers without a date and the command that produced
   them. Canonical project names: `lezz.go`, `lezz.sea`, `local-time`, `smoke-alarm`, `adhd`,
-  `isotope`, `tuner`, `lab-safety`.
+  `isotope`, `tuner`, `lab-safety`, `le.plot`, `le.critic`.
 
 ## Design
 

@@ -8,8 +8,10 @@ tags: story, profile
 
 # James Gibson
 
-I'm James, a Node.js Platform Architect living in Denver, Colorado. I work remotely, and have
-since moving here from the DC metro area in August 2013. Self-taught, community-raised.
+I'm James, a systems and platform architect living in Denver, Colorado. The commercial record
+includes Node.js and TypeScript, but the design problem has never been the runtime: can a third
+party check the claim? I work remotely, and have since moving here from the DC metro area in
+August 2013. Self-taught, community-raised.
 
 **I make claims checkable.** Every system I have observed appears to fail the same way: one part
 goes missing, the output stays plausible, and nobody notices. Energy reporting, deployment

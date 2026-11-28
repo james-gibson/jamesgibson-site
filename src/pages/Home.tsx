@@ -15,7 +15,7 @@ const base = import.meta.env.BASE_URL
 export function Home() {
   usePageMeta(
     undefined,
-    'James Gibson is a Node.js Platform Architect in Denver. His work, his approach to platform engineering, and how to reach him.',
+    'James Gibson is a systems and platform architect in Denver. He turns ambiguous, probabilistic systems into software that can be audited, replayed and trusted in production.',
   )
   const navigate = useNavigate()
   const { mode } = useMotion()
@@ -39,16 +39,16 @@ export function Home() {
               <h1 className="mt-6 text-4xl leading-[1.05] font-semibold tracking-tight text-cream sm:text-6xl">
                 James Gibson,
                 <br />
-                <span className="text-pulse">Node.js Platform Architect</span>.
+                <span className="text-pulse">I make claims checkable.</span>
               </h1>
             </MotionReveal>
 
             <MotionReveal preset="fade-up" delay={120}>
               <p className="mt-6 max-w-xl text-lg leading-8 text-muted">
-                <span className="font-semibold text-cream">I make claims checkable.</span> I work at
-                the boundary between a system and the people who have to use it — where a correct
-                design and a usable one are the same problem. Platform architecture, developer
-                enablement and technical leadership are how I do that.
+                Systems and platform architect in Denver. Twenty-six years of programming is the
+                baseline; the work now is turning ambiguous, probabilistic systems into software
+                that can be audited, replayed and trusted after launch — across runtimes, at the
+                boundary where a correct design and a usable one are the same problem.
               </p>
             </MotionReveal>
 

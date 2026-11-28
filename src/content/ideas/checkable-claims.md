@@ -48,6 +48,8 @@ thing I admitted, and can I show it?*
 ## Where you can see it
 
 - [The lint rule](/ideas/lint-rule) — a boundary that was left to convention, and what it cost.
+- [The critic](https://james-gibson.github.io/le.critic/) — the same argument, run as a
+  reproducible verification report.
 - [The last five years](/ideas/generator-notes) — eight working notes from trying to make one
   generator honest.
 - [The lab projects](/work) — the composition: protocol, monitor, dashboard, orchestrator, docs.

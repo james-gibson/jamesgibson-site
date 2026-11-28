@@ -1,30 +1,36 @@
 ---
 title: Approach
-description: The three specialties James is asked about — leadership, enablement and architecture.
+description: Three operating standards — contracts, enablement and ownership — and the failure each one prevents.
 order: 20
-updated: 2026-11-19
-tags: specialties, leadership
+updated: 2026-11-28
+tags: standards, leadership
 ---
 
 # Approach
 
-## Technical leadership
+These are the conditions I need to do the work, written as rules that can be broken. Each one
+names the failure it prevents.
 
-When the constraints are known — or when they are not — I use data-driven methods to identify
-present and future challenges, then effect change at the micro-technical level across an
-organisation. The small change and the organisational change are the same job viewed from two
-distances.
+## Architecture: interfaces are contracts, not suggestions
 
-## Self-service developer enablement
+If the documentation, the spec and the runtime behaviour can silently disagree, the system is not
+finished. A boundary is real when a change on one side breaks the build on the other — an
+addressed presupposition, not a convention everyone is expected to remember.
+[The lint rule](/ideas/lint-rule) is what happens when the seam is left to convention.
 
-Making it easy for engineers to ship code. Systems that do not frustrate engineers at the micro
-level correlate, in my experience, with project success at the macro level. That is a correlation,
-not a law: the point is to measure both ends rather than assume the connection.
+## Self-service developer enablement: zero magic, explicit failure
 
-## Architecture
+Heavy scaffolding hides the build until it breaks. I prefer a workflow a new engineer can read end
+to end: plain git, a build that verifies itself, and failure modes that are explicit and
+reproducible. Enablement is measured by how quickly someone else can change the system without
+asking me.
 
-People architecture. Conway's law is a tool rather than a limitation. Handoffs should be clear and
-precise, and the people on both sides of a handoff should be respected during the process.
+## Technical leadership: no handoff theatre
+
+Product direction, customer reality and system trade-offs belong in the same room. One owner
+carries an ambiguous 0-to-1 problem to a production invariant; splitting those decisions across a
+handoff is how a correct design becomes an unusable one. Conway's law describes the boundary; it
+is not permission to stop designing it.
 
 ## What this site is not
 
