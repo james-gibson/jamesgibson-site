@@ -1,18 +1,19 @@
 ---
 title: Experience
-description: Where the work has been tested — U.S. Navy installations, warehouse routing, lending, cannabis compliance, infrastructure and the lab.
+description: Where the work has been tested — the Navy, warehouse routing, lending, cannabis compliance, e-commerce, consumer platforms, consulting and the lab.
 order: 40
-updated: 2026-11-20
+updated: 2026-11-28
 tags: CV, employment, history
 ---
 
 # Experience
 
-The role record is short: GISi, Geospatial Developer, July 2012 to present, remote from Denver
-since August 2013. The work inside it is not short. What follows is the tested history rather than
-a list of stacks; the stacks belong in the [technical CV](/about/cv-technical).
+The full role record runs from GISi in 2012 to Gibsunas Consulting today: GISi, Apto, Flowhub,
+Shutterstock, Resideo and Gibsunas. The work inside those roles is not short. What follows is the
+tested history rather than a list of stacks; the stacks and exact dates belong in the
+[technical CV](/about/cv-technical).
 
-## 2012 — NSGEM, U.S. Navy (CNIC, worldwide installations)
+## 2012–2014 — NSGEM, U.S. Navy (CNIC, worldwide installations)
 
 Created by Sandrine Schultz, energy program manager at Commander, Navy Installations Command — the
 project I'm proudest of. Over 62,000 facility billing statements were mapped to utility-level usage
@@ -40,14 +41,22 @@ used Node.js, Angular.js, socket.io, Leaflet and AWS/Dynamo; migrating `api/v0` 
 implementing the new v1 features earned GISi's Innovation Application Award at the 2014 ESRI
 partner conference.
 
-## 2016–2017 — Apto
+## 2014–2016 — Apto
 
-Source-driven deployment for a Salesforce managed package, early 2016 — committed metadata,
-scripted deploy, a fixture repo to test the build step. Also the year I learned that a commission
-engine can be arithmetically perfect and still be wrong, because the hard part is not computing the
-residue, it is assigning it.
+Worked as a lead with small cross-functional teams of designers, developers and stakeholders to
+build new features and applications; trained new developers, reviewed code and managed product
+promotions onto the Force.com platform. Source-driven deployment for a Salesforce managed package,
+early 2016 — committed metadata, scripted deploy, a fixture repo to test the build step. Also the
+year I learned that a commission engine can be arithmetically perfect and still be wrong, because
+the hard part is not computing the residue, it is assigning it.
 
-## 2017 — Flowhub
+## 2016–2017 — Flowhub
+
+Platform Architect from October to November 2016, then Director of Engineering and Product until
+August 2017. Assessed the health of a Meteor/Mongo monolith; managed a team of 12 engineers and
+product owners; oversaw four iOS applications, three Electron applications, two web applications
+and a centralized API tracking millions of dollars in transactions daily; led the consolidation of
+disparate stacks onto JavaScript.
 
 Proposed the fix for purchase-limit looping before the Sweet Leaf raid: hash the license details,
 verify the limit against a public ledger. Enforcement without identification. Sweet Leaf lost 26
@@ -68,6 +77,34 @@ thousand prototype deploys, brought back one at a time, while pre-scheduled user
 and 8 a.m. emergency calls with vendors like Rancher became routine. The cost of undocumented
 systems is measured in the wages of the people rebuilding them: repairs, delays and the lost
 window, at a Fortune 500 company — approximately seven to eleven million.
+
+## 2017–now — Gibsunas Consulting, LLC
+
+Platform Architect and co-founder. Managed multiple private npm packages and their pipelines;
+designed a custom metrics tool tracking component adoption across hundreds of repositories; used
+natural language processing and Go to build a self-service account-recovery and user-training
+chatbot; migrated ES5 codebases to TypeScript for startups and enterprise clients; designed
+self-documenting APIs; built custom home automation software. The consulting work overlaps the
+full-time roles that follow.
+
+## 2019–2021 — Shutterstock
+
+Senior software engineer on the core e-commerce site and Express API. Built a prototype AppSync
+GraphQL service to estimate the cost of replacing the Express API; migrated a Lerna React monorepo
+of nearly 150 private npm packages to Nx; coordinated an international team of Nrwl contractors
+through the migration with minimal impact on more than 60 daily contributors; ran Nx training and
+mentoring; investigated a production memory leak. The full list is in the
+[technical CV](/about/cv-technical).
+
+## 2021–2024 — Resideo
+
+Technical owner of a critical software platform in Resideo's ecosystem of consumer and
+professional products. Platform engineering: CI/CD, a team of six, self-service developer
+enablement, Sentry and OpenTelemetry, and stakeholder work across identity, marketing, customer
+service, Salesforce/Informatica, cloud and SaaS billing. Graph engineering: a code-first federated
+GraphQL system with 40+ subgraphs, 500+ types and 2,500+ fields across four GraphOS environments.
+Node engineering: 1.3 million node modules reduced to 45 thousand without stopping delivery. The
+detail is in the [technical CV](/about/cv-technical).
 
 ## 2025–now — the lab
 
