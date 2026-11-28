@@ -124,7 +124,7 @@ feedback loops.
 - Used Visualforce, Apex, HTML, CSS, JavaScript and other tools to build simple, engaging
   applications for commercial real-estate brokers.
 
-## Geographic Information Services, Inc. — Geospatial Developer
+## Geographic Information Services, Inc. (GISi) — Geospatial Developer
 
 **Jul 2012 to Oct 2014 · Remote**
 

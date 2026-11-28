@@ -104,7 +104,7 @@ Express API; Nx migration of a React monorepo with nearly 150 private packages; 
 international contractor team with minimal impact on more than 60 daily contributors.
 
 **Flowhub — Director of Engineering and Product · Nov 2016 to Aug 2017; Platform Architect ·
-Oct 2016 to Nov 2016.** Managed 12 engineers and product owners; oversaw four iOS apps, three
+Oct 2016 to Nov 2016.** Managed a team of 12 engineers and product owners; oversaw four iOS apps, three
 Electron apps, two web apps and a centralized API; consolidated disparate stacks onto JavaScript.
 
 **Apto — Senior Software Engineer · Feb 2015 to Oct 2016; Software Engineer · Oct 2014 to Feb
