@@ -1,35 +1,42 @@
 {
   "schema": 1,
-  "generated_at": "2026-11-27T14:05:37+00:00",
+  "generated_at": "2026-11-28T08:06:06+00:00",
   "stale_after_seconds": 3600,
-  "state": "unreachable",
+  "state": "live",
   "lab": {
     "instance": null,
     "isotope": null,
-    "rung": null,
-    "role": null,
-    "ready": null
+    "rung": 2,
+    "role": "standalone",
+    "ready": "ready"
   },
   "tools": [
     {
       "name": "adhd",
-      "reachable": false,
-      "rung": null,
-      "ready": null,
-      "lights": null,
+      "reachable": true,
+      "rung": 2,
+      "ready": "ready",
+      "lights": {
+        "total": 1240,
+        "green": 107,
+        "yellow": 0,
+        "red": 1133,
+        "dark": 0,
+        "unknown": 0
+      },
       "red": []
     },
     {
       "name": "ocd-smoke-alarm",
-      "reachable": false,
+      "reachable": true,
       "rung": null,
-      "ready": null,
+      "ready": false,
       "lights": null,
       "red": []
     },
     {
       "name": "lezz.go",
-      "reachable": false,
+      "reachable": true,
       "rung": null,
       "ready": null,
       "lights": null,
@@ -45,8 +52,8 @@
     },
     {
       "name": "isotope",
-      "reachable": false,
-      "rung": null,
+      "reachable": true,
+      "rung": 2,
       "ready": null,
       "lights": null,
       "red": []
@@ -62,20 +69,27 @@
   ],
   "protections": {
     "observed": 11,
-    "match": 0,
-    "drift": 0,
-    "unverified": 1,
-    "unobserved": 10,
-    "drifting": []
+    "match": 2,
+    "drift": 6,
+    "unverified": 3,
+    "unobserved": 0,
+    "drifting": [
+      "adhd.bind.loopback",
+      "adhd.gate.enabled",
+      "adhd.host.origin",
+      "lezz.demo.adhd-bind",
+      "smoke.health.bind",
+      "smoke.hosted.bind"
+    ]
   },
   "totals": {
     "tools": 6,
-    "reachable": 1,
+    "reachable": 5,
     "lights": {
-      "total": 0,
-      "green": 0,
+      "total": 1240,
+      "green": 107,
       "yellow": 0,
-      "red": 0,
+      "red": 1133,
       "dark": 0,
       "unknown": 0
     }
