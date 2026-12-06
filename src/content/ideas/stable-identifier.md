@@ -15,6 +15,15 @@ cross-universe references, with stable declarative ids." The contract, written o
 **addressability, not existence or charge**. Deleting a thing does not invalidate its name. A
 reference means something only while the id stays put.
 
+The idea is older than the repository. In 2016 I met it twice. A commission engine can be
+arithmetically perfect and still be wrong — the hard part is not computing the residue, it is
+**assigning** it; thirds of a cent do not divide, and [someone has to own the
+remainder](/about/values). At Flowhub I proposed the fix for purchase-limit looping before the
+Sweet Leaf raid: [hash the license details and verify the limit against a public
+ledger](/about/experience) — enforcement without identification. Same problem both times: stable
+ownership of a record, and the id that names the owner. local-time is where I finally gave the
+abstraction a name.
+
 The contract is visible in code. [challenger.ts](https://github.com/james-gibson/local-time/blob/main/src/config/universes/nasa/challenger.ts)
 records STS-51L under one id — `nasa:challenger:1986` — with `aliases` (`Challenger`, `STS-51L`,
 `Space Shuttle Challenger disaster`) that all resolve to it, a `realityAnchor` pointing at the real
