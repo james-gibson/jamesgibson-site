@@ -16,9 +16,10 @@ cross-universe references, with stable declarative ids." The contract, written o
 reference means something only while the id stays put.
 
 The idea is older than the repository. At NSGEM in 2012, designing an *in the list / not in the
-list* filter over every property the Navy holds on the planet, the real question was where the
-identity hierarchy ends — `IWorld`, or `IRegion`, or `ISolarSystem` — because locking the schema is
-choosing the level, and the filter is only right if the level is. In 2016 I met it twice. A
+list* filter over every property the Navy holds, the real question was where the identity hierarchy
+ends — `IWorld`, `IRegion`, or `ISolarSystem`. A model that large has to pick a top, and the pick
+has to be honest: there is a Space Force now, so a moon facility is not far-fetched. The joke was
+always in the billing — the military charging for light on the moon. In 2016 I met it twice. A
 commission engine can be
 arithmetically perfect and still be wrong — the hard part is not computing the residue, it is
 **assigning** it; thirds of a cent do not divide, and [someone has to own the
