@@ -19,7 +19,9 @@ The idea is older than the repository. At NSGEM in 2012, designing an *in the li
 list* filter over every property the Navy holds, the real question was where the identity hierarchy
 ends — `IWorld`, `IRegion`, or `ISolarSystem`. A model that large has to pick a top, and the pick
 has to be honest: there is a Space Force now, so a moon facility is not far-fetched. The joke was
-always in the billing — the military charging for light on the moon. In 2016 I met it twice. A
+always in the billing — the military charging for light on the moon. The question underneath was
+narrower: was the id good enough for *this* schema version and *this* specific contract? It was. An
+id is never good in the abstract — only good for a declared context. In 2016 I met it twice. A
 commission engine can be
 arithmetically perfect and still be wrong — the hard part is not computing the residue, it is
 **assigning** it; thirds of a cent do not divide, and [someone has to own the
@@ -82,6 +84,12 @@ care about checkable claims arrive at independently. The part I can date is that
 it — same premise, same moves (a stable id, dedupe by identity, a checkable gate for "done") — in
 September 2025 and October 2026, before the proof was released on 20 November 2026 and before the
 paper.
+
+The same question runs through my own work at every scale. [le.go](https://james-gibson.github.io/le.go/)
+treats a citation as the event — a spoken remix grant anchored to its own clock, so its meaning does
+not drift with the medium that plays it. The alarm cluster's scale tests are scale-invariance tests:
+does the id keep holding as the membership grows? The stable-id question is not only a programming
+question, an internet question, or a science question. It is a problem everywhere.
 
 [The thesis](/ideas/checkable-claims) is the long version: an answer has to carry enough of its own
 provenance that a third party can tell when the premise moved. A stable id is the first half. This
