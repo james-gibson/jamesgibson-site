@@ -15,7 +15,11 @@ cross-universe references, with stable declarative ids." The contract, written o
 **addressability, not existence or charge**. Deleting a thing does not invalidate its name. A
 reference means something only while the id stays put.
 
-The idea is older than the repository. In 2016 I met it twice. A commission engine can be
+The idea is older than the repository. At NSGEM in 2012, designing an *in the list / not in the
+list* filter over every property the Navy holds on the planet, the real question was where the
+identity hierarchy ends — `IWorld`, or `IRegion`, or `ISolarSystem` — because locking the schema is
+choosing the level, and the filter is only right if the level is. In 2016 I met it twice. A
+commission engine can be
 arithmetically perfect and still be wrong — the hard part is not computing the residue, it is
 **assigning** it; thirds of a cent do not divide, and [someone has to own the
 remainder](/about/values). At Flowhub I proposed the fix for purchase-limit looping before the
