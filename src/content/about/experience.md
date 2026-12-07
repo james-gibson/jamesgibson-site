@@ -22,6 +22,7 @@ each number to believe. The Energy Biggest Loser competition was scored on it; t
 International Special Achievement Award, and the Navy credited CNIC for standing out among more
 than 100,000 organizations
 ([navy.mil](https://www.navy.mil/Press-Office/News-Stories/display-news/Article/2265327/from-the-shore-navy-installations-take-energy-initiatives-to-the-next-level/)).
+GISi received its Innovation Application Award at the 2014 ESRI Partner Conference.
 
 This is where [user ease became a correctness property](/about/values): the score was part of the
 product, not a footnote about it.
@@ -45,8 +46,6 @@ in November 2013.
 - **Prototype servers:** built them. The lead wanted data in RAM because it beat DynamoDB on reads.
   It did. It also removed durability, which was the only axis that mattered.
 - **Product stack:** Node.js, Angular.js, socket.io, Leaflet and AWS DynamoDB.
-- **Recognition:** migrating `api/v0` to `api/v1` and implementing the new v1 features earned
-  GISi's Innovation Application Award at the 2014 ESRI partner conference.
 - **Project record:** [James Gibson on LinkedIn](https://www.linkedin.com/in/jameswgibsonjr/).
 
 ## 2014–2016 — Apto
