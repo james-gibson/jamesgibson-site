@@ -2,7 +2,7 @@
 title: Experience
 description: Where the work has been tested — the Navy, warehouse routing, lending, cannabis compliance, e-commerce, consumer platforms, consulting and the lab.
 order: 40
-updated: 2026-11-28
+updated: 2026-12-07
 tags: CV, employment, history
 ---
 
@@ -35,11 +35,19 @@ discrete math to do it honestly. That reason is the artifact: see
 
 ## 2014–2016 — GeoMetri (acquired by Acuity Brands)
 
-Built the prototype servers. The lead wanted data in RAM because it beat DynamoDB on reads. It
-did. It also removed durability, which was the only axis that mattered. The rest of the project
-used Node.js, Angular.js, socket.io, Leaflet and AWS/Dynamo; migrating `api/v0` to `api/v1` and
-implementing the new v1 features earned GISi's Innovation Application Award at the 2014 ESRI
-partner conference.
+**GeoMetri — physical measurement tools for real-life visitors.** The public project record starts
+in November 2013.
+
+- **API migration:** managed `api/v0` → `api/v1`.
+- **v1 system management:** implemented new features to aid system management through the v1 API.
+- **SaaS API work:** provided API design and implementation support for GeoMetri's expansion as a
+  SaaS product.
+- **Prototype servers:** built them. The lead wanted data in RAM because it beat DynamoDB on reads.
+  It did. It also removed durability, which was the only axis that mattered.
+- **Product stack:** Node.js, Angular.js, socket.io, Leaflet and AWS DynamoDB.
+- **Recognition:** migrating `api/v0` to `api/v1` and implementing the new v1 features earned
+  GISi's Innovation Application Award at the 2014 ESRI partner conference.
+- **Project record:** [James Gibson on LinkedIn](https://www.linkedin.com/in/jameswgibsonjr/).
 
 ## 2014–2016 — Apto
 
