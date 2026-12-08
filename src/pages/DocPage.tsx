@@ -13,8 +13,12 @@ export function DocPage({ page }: { page: Page }) {
   const editUrl = `https://github.com/james-gibson/jamesgibson-site/edit/main/src/content/${page.path}.md`
 
   return (
-    <div className="mx-auto grid w-full max-w-6xl gap-12 px-5 py-12 sm:px-8 sm:py-16 lg:grid-cols-[minmax(0,1fr)_220px]">
-      <article className="min-w-0">
+    <div
+      className={`mx-auto grid w-full max-w-6xl gap-12 px-5 py-12 sm:px-8 sm:py-16 lg:grid-cols-[minmax(0,1fr)_220px] ${
+        page.slug === 'cv-one-page' ? 'cv-one-page-shell' : ''
+      }`}
+    >
+      <article className={`min-w-0 ${page.slug === 'cv-one-page' ? 'cv-one-page' : ''}`}>
         <nav aria-label="Breadcrumb" className="flex items-center gap-2 text-xs text-muted">
           <Link to={`/${page.section}`} className="hover:text-cream">
             {meta.label}

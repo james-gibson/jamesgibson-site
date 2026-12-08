@@ -172,3 +172,107 @@ article h3,
 article blockquote {
   overflow-wrap: anywhere;
 }
+
+/* ------------------------------------------------------------------------- */
+/* One-page CV — print is the deliverable, not a screenshot of the site.     */
+/* The screen page keeps the site chrome; the printed page is a clean sheet. */
+/* ------------------------------------------------------------------------- */
+@media print {
+  @page {
+    size: letter;
+    margin: 0.5in;
+  }
+
+  html,
+  body {
+    background: #fff !important;
+    color: #000 !important;
+  }
+
+  body {
+    font-size: 10.5pt;
+    line-height: 1.3;
+  }
+
+  .site-header,
+  .site-footer,
+  .cv-one-page nav[aria-label='Breadcrumb'],
+  .cv-one-page > header > p,
+  .cv-one-page > header > div,
+  .cv-one-page nav.mt-12,
+  main aside {
+    display: none !important;
+  }
+
+  main,
+  .cv-one-page-shell,
+  .cv-one-page,
+  .cv-one-page > header,
+  .cv-one-page > div {
+    display: block !important;
+    width: auto !important;
+    max-width: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
+  .cv-one-page {
+    color: #000 !important;
+  }
+
+  .cv-one-page > header {
+    border: 0 !important;
+  }
+
+  .cv-one-page h1 {
+    margin: 0 0 2pt !important;
+    color: #000 !important;
+    font-size: 22pt !important;
+    line-height: 1.1 !important;
+  }
+
+  .cv-one-page h2 {
+    margin: 9pt 0 3pt !important;
+    padding-bottom: 2pt !important;
+    border-bottom: 1px solid #000 !important;
+    color: #000 !important;
+    font-size: 10pt !important;
+    letter-spacing: 0.08em !important;
+    line-height: 1.2 !important;
+    text-transform: uppercase !important;
+  }
+
+  .cv-one-page p,
+  .cv-one-page li {
+    color: #000 !important;
+    font-size: 9.6pt !important;
+    line-height: 1.28 !important;
+  }
+
+  .cv-one-page p {
+    margin: 2pt 0 !important;
+  }
+
+  .cv-one-page ul {
+    margin: 1pt 0 0 !important;
+    padding-left: 14pt !important;
+  }
+
+  .cv-one-page li {
+    margin: 0 0 2pt !important;
+  }
+
+  .cv-one-page a {
+    color: #000 !important;
+    text-decoration: none !important;
+  }
+
+  .cv-one-page strong {
+    color: #000 !important;
+  }
+
+  .cv-one-page * {
+    background: transparent !important;
+    box-shadow: none !important;
+  }
+}

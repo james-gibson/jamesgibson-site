@@ -199,6 +199,35 @@ if (!llms) {
   }
 }
 
+// --- 8b. the one-page CV is the verified page, not a vibe -----------------
+const cvHtml = await readText(join(DIST, 'about', 'cv-one-page', 'index.html')).catch(() => '')
+if (!cvHtml) {
+  fail('cv', 'dist/about/cv-one-page/index.html is missing')
+} else {
+  for (const required of [
+    'Derived, not stored',
+    '1.3M node modules to 45K',
+    '40+ subgraphs',
+    '150-package Lerna',
+    'le.critic process audit',
+    'lemon-extract',
+  ]) {
+    if (!cvHtml.includes(required)) fail('cv', `the one-page CV is missing "${required}"`)
+  }
+  for (const banned of [
+    'Technical owner of a critical platform',
+    'Owns production systems end to end',
+  ]) {
+    if (cvHtml.includes(banned)) fail('cv', `the one-page CV still contains the unfalsifiable line "${banned}"`)
+  }
+  const cssText = (
+    await Promise.all(files.filter((file) => file.endsWith('.css')).map((file) => readText(file)))
+  ).join('\n')
+  if (!cssText.includes('@media print') || !cssText.includes('.cv-one-page')) {
+    fail('cv', 'the print stylesheet does not scope the one-page CV')
+  }
+}
+
 // --- 9. findable: robots, sitemap, catalog, initial HTML ------------------
 const robots = await readText(join(DIST, 'robots.txt')).catch(() => '')
 if (!/^User-agent: \*/m.test(robots)) {
