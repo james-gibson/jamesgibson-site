@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-07T08:22:27+00:00",
+  "generated_at": "2026-12-08T13:41:41+00:00",
   "stale_after_seconds": 3600,
   "state": "live",
   "lab": {
@@ -17,10 +17,10 @@
       "rung": 2,
       "ready": "ready",
       "lights": {
-        "total": 1240,
-        "green": 107,
+        "total": 1270,
+        "green": 102,
         "yellow": 0,
-        "red": 1133,
+        "red": 1168,
         "dark": 0,
         "unknown": 0
       },
@@ -86,10 +86,10 @@
     "tools": 6,
     "reachable": 5,
     "lights": {
-      "total": 1240,
-      "green": 107,
+      "total": 1270,
+      "green": 102,
       "yellow": 0,
-      "red": 1133,
+      "red": 1168,
       "dark": 0,
       "unknown": 0
     }
