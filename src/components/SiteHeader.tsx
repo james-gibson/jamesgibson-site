@@ -7,7 +7,7 @@ const linkActive = 'bg-surface-2 text-cream'
 
 export function SiteHeader() {
   return (
-    <header className="sticky top-0 z-50 border-b border-line/80 bg-ink/85 backdrop-blur-md">
+    <header className="site-header sticky top-0 z-50 border-b border-line/80 bg-ink/85 backdrop-blur-md">
       <div className="mx-auto flex w-full max-w-6xl items-center gap-4 px-5 py-3 sm:px-8">
         <NavLink to="/" className="group flex items-center gap-2.5" aria-label="James Gibson — home">
           <span className="relative grid h-7 w-7 place-items-center rounded-lg border border-line bg-surface">

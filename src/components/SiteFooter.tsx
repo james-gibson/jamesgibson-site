@@ -5,7 +5,7 @@ const base = import.meta.env.BASE_URL
 
 export function SiteFooter() {
   return (
-    <footer className="mt-20 border-t border-line/80 bg-surface/40">
+    <footer className="site-footer mt-20 border-t border-line/80 bg-surface/40">
       <div className="mx-auto grid w-full max-w-6xl gap-10 px-5 py-12 sm:px-8 md:grid-cols-[1.4fr_1fr_1fr]">
         <div>
           <p className="text-sm font-semibold text-cream">
